@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="shortcut icon" type="image/x-icon" href="./logo.svg">
+    <title>Care Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="all.css"> -->
+</head>
+<body>
+
+<!-- start Bar -->
+<div class="miniNav">
+    <div class="left-side">
+       <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Careers</a></li>
+       </ul>
+    </div><!-- end left-side -->
+    <div class="right-side">
+        <ul>
+            <li><a href="#" tabindex="0">My Wishlist</a></li>
+            <li><a href="#" tabindex="0">Track Your Order</a></li>
+            <li><a href="#"><i class="fab fa-facebook face"></i></a></li>
+            <li><a href="#"><i class="fab fa-instagram insta"></i></a></li>
+            <li><a href="#"><i class="fab fa-twitter twitter"></i></a></li>
+            <li><a href="#"><i class="fab fa-linkedin-in in"></i></a></li>
+            <li><a href="#"><i class="fab fa-youtube tube"></i></a></li>
+        </ul>
+    </div><!-- end right-side -->
+</div><!-- end miniNav -->
+<hr>
+
+<div class="navBar">
+    <div class="navBar-content">
+        <i class="fas fa-spa"></i>
+        <h1>Care <span>Shop</span></h1>
+    </div><!-- end navBar-content -->
+    
+    <!-- Mobile burger menu button -->
+    <button class="burger-menu" onclick="toggleMobileMenu()">
+        <i class="fas fa-bars"></i>
+    </button>
+    
+    <div class="navBar-buttons" id="mobileMenu">
+        <ul>
+            <li><a href="#" class="link">home</a></li>
+            <li><a href="#" class="link">brushes</a></li>
+            <li><a href="#" class="link">powder</a></li>
+            <li><a href="#" class="link">lipsticks</a></li>
+            <li class="down" onclick="toggleDropdown(event)">
+               <a href="#" class="link">
+                   pages <span><i class="fas fa-angle-down arrow"></i></span>
+               </a>
+            <div class="drop">
+                 <ul>
+                    <li class="first-list">Pages</li>
+                    <li class="link-drop">Login</li>
+                    <li class="link-drop">Cart</li>
+                    <li class="link-drop">Product Details</li>
+                    <li class="link-drop">Product Checkout</li>
+                 </ul>
+                 <ul>
+                    <li class="first-list">Blog</li>
+                    <li class="link-drop"> Element</li>
+                    <li class="link-drop"> Blog Details</li>
+                 </ul>
+            </div>
+            </li>
+            <li><a href="#" class="link">contact</a></li>
+        </ul>
+    </div><!-- end navBar-buttons -->
+    
+    <div class="navBar-icons">
+        <ul>
+            <li><a href="#"><i class="fas fa-search"></i></a></li>
+            <li><a href="#"><i class="fas fa-user"></i></a></li>
+            <li><a href="#"><i class="fas fa-shopping-cart car"></i></a></li>
+        </ul>
+    </div><!-- end navBar-icons -->
+</div><!-- end navBar -->
+
+<div class="banner">
+    <p>Sale Up To 50% Biggest Discounts. Hurry! Limited Perriod Offer <a href="#" class="animation-spacing">Shop Now</a></p>
+</div>
+<!-- end Bar -->
+
+<!-- start header -->
+<div class="header">
+    <div class="header-content">
+        <p class="small-title">fashion sale</p>
+        <h2>minimal women style</h2>
+        <p>Consectetur adipisicing elit. Laborum fuga incidunt laboriosam voluptas iure, delectus dignissimos facilis neque nulla earum</p>
+        <button>shop now</button>
+    </div><!-- end header-content -->
+</div><!-- end header -->
+
+<br>
+<br>
+
+<!-- start first/products section -->
+<div class="products">
+   <div class="products-content">
+     <div class="product view">
+        <img src="./images/product1.avif" alt="">
+        <div class="product">
+            <h2>Serum</h2>
+            <a href="#">Shop Now</a>
+        </div><!-- end product -->
+    </div><!-- end product view -->
+    <div class="product view">
+        <img src="./images/product2.avif" alt="">
+        <div class="product">
+            <h2>Moisturiser</h2>
+            <a href="#">Shop Now</a>
+        </div><!-- end product -->
+    </div><!-- end product view -->
+    <div class="product view">
+        <img src="./images/product3.jpg" alt="">
+        <div class="product">
+            <h2>Toner</h2>
+            <a href="#">Shop Now</a>
+        </div><!-- end product -->
+    </div><!-- end product view -->
+   </div><!-- end products-content -->
+</div><!-- end products -->
+<!-- end products section -->
+
+<br>
+<br>
+
+<!-- start second/trend section -->
+<div class="trend">
+   <div class="trend-content">
+     <h3>trending this week</h3>
+     <div class="menu">
+        <a href="#">brushes</a>
+        <a href="#" class="lip">lipsticks</a>
+        <a href="#">powder</a>
+        <a href="#">fashion</a>
+     </div><!-- end menu -->
+   </div><!-- end trend-content -->
+    <div class="border"></div>
+<br>
+<br>
+<br>
+   <div class="trend-images">
+    <i class="fas fa-angle-left"></i>
+    <div class="image-content">
+    <div class="image-trend">
+        <img src="./images/trend1.jpg" alt="">
+        <div class="iicon">
+            <a href="#"><i class="fas fa-cart-plus"></i></a>
+            <a href="#"><i class="far fa-heart"></i></a>
+            <a href="#"><i class="fas fa-search-plus"></i></a>
+        </div><!-- end iicon -->
+    </div><!-- end image-trend -->
+    <h5>Cashmere Tank + Bag</h5>
+    <p>$99.99 <del>$120.00</del></p>
+</div><!-- end image-content -->
+
+    <div class="image-content">
+       <div class="image-trend"><!-- start div -->
+         <img src="./images/trend2.png" alt="">
+        <div class="iicon">
+            <a href="#"><i class="fas fa-cart-plus"></i></a>
+            <a href="#"><i class="far fa-heart"></i></a>
+            <a href="#"><i class="fas fa-search-plus"></i></a>
+        </div><!-- end iicon -->
+         </div><!-- end image-trend -->
+        <h5>Cashmere Tank + Bag</h5>
+        <p>$99.99 <del>$120.00</del></p>
+    </div><!-- end image-content -->
+
+    <div class="image-content">
+       <div class="image-trend"><!-- start div -->
+         <img src="./images/trend3.jpg" alt="">
+         <div class="iicon">
+            <a href="#"><i class="fas fa-cart-plus"></i></a>
+            <a href="#"><i class="far fa-heart"></i></a>
+            <a href="#"><i class="fas fa-search-plus"></i></a>
+        </div><!-- end iicon -->
+        </div><!-- end image-trend -->
+        <h5>Cashmere Tank + Bag</h5>
+        <p>$99.99 <del>$120.00</del></p>
+    </div><!-- end image-content -->
+
+    <div class="image-content">
+       <div class="image-trend"><!-- start div -->
+         <img src="./images/trend4.jpg" alt="">
+         <div class="iicon">
+            <a href="#"><i class="fas fa-cart-plus"></i></a>
+            <a href="#"><i class="far fa-heart"></i></a>
+            <a href="#"><i class="fas fa-search-plus"></i></a>
+        </div><!-- end iicon -->
+         </div><!-- end image-trend -->
+        <h5>Cashmere Tank + Bag</h5>
+        <p>$99.99 <del>$120.00</del></p>
+    </div><!-- end image-content -->
+    <i class="fas fa-angle-right"></i>
+   </div><!-- end trend-images -->
+</div><!-- end trend -->
+<!-- end trend section -->
+
+<br>
+
+<!-- start third/testimonial section -->
+<div class="testimonial">
+    <h2>customer testimonial</h2>
+    <div class="testimonial-content">
+        <i class="fas fa-angle-left"></i>
+        <p>Everybody is different, which is why we offer styles for every body. Laborum fuga incidunt laboriosam voluptas iure, delectus dignissimos facilis neque nulla earum.</p>
+        <i class="fas fa-angle-right"></i>
+         </div><!-- end testimonial-content -->
+        <div class="customer">
+            <div class="image">
+            <div>
+                <img src="./images/marwa.jpg" alt="">
+            </div>
+            <div>
+                <h3>jessika john</h3>
+            <p>makeup artist</p>
+            </div>
+            </div><!-- end image -->
+            
+        </div><!-- end customer -->
+</div><!-- end testimonial -->
+
+<br>
+<br>
+<!-- start fourth/like section -->
+<div class="like">
+    <h2>you may like</h2>
+    <div class="like-content">
+        <i class="fas fa-angle-left"></i>
+        <div class="like-images">
+            <div>
+                <img src="./images/like1.png" alt="">
+             <div class="icon">
+            <a href="#"><i class="fas fa-cart-plus"></i></a>
+            <a href="#"><i class="far fa-heart"></i></a>
+            <a href="#"><i class="fas fa-search-plus"></i></a>
+           </div><!-- end icon -->
+            <h5>Blending Sponge Set</h5>
+        <p>$50.00 <del>$60.00</del></p>
+            </div><!-- end div -->
+        </div><!-- end like-images -->
+         <div class="like-images">
+           <div>
+             <img src="./images/like2.jpg" alt="">
+             <div class="icon">
+            <a href="#"><i class="fas fa-cart-plus"></i></a>
+            <a href="#"><i class="far fa-heart"></i></a>
+            <a href="#"><i class="fas fa-search-plus"></i></a>
+        </div><!-- end icon -->
+            <h5>Matte Lipstick Collection</h5>
+        <p>$125.00 <del>$150.00</del></p>
+           </div><!-- end div -->
+        </div><!-- end like-images -->
+         <div class="like-images">
+            <div>
+                <img src="./images/like3.png" alt="">
+             <div class="icon">
+            <a href="#"><i class="fas fa-cart-plus"></i></a>
+            <a href="#"><i class="far fa-heart"></i></a>
+            <a href="#"><i class="fas fa-search-plus"></i></a>
+        </div><!-- end icon -->
+            <h5>Volumizing Mascara Set</h5>
+        <p>$145.00 <del>$160.00</del></p>
+            </div><!-- end div -->
+        </div><!-- end like-images -->
+         <div class="like-images">
+           <div>
+             <img src="./images/like4.jpg" alt="">
+             <div class="icon">
+            <a href="#"><i class="fas fa-cart-plus"></i></a>
+            <a href="#"><i class="far fa-heart"></i></a>
+            <a href="#"><i class="fas fa-search-plus"></i></a>
+        </div><!-- end icon -->
+            <h5>Creamy Lipstick Duo</h5>
+        <p>$90.50 <del>$110.00</del></p>
+           </div><!-- end div -->
+        </div><!-- end like-images -->
+        <i class="fas fa-angle-right"></i>
+    </div><!-- end like-content -->
+</div><!-- end like -->
+
+<br>
+<!-- start fifth/news section -->
+<div class="news">
+    <h2>latest news</h2>
+    <div class="news-content">
+        <div class="news-images">
+            <img src="./images/Hair-specialist.jpg" alt="">
+            <p>Hazel Andrea</p>
+            <h5>Hair specialist</h5>
+            <p>Consectetur adipisicing elit. Laborum fuga incidunt laboriosam voluptas iure, delectus..</p>
+            <a href="#">read more</a>
+        </div><!-- end news-images -->
+         <div class="news-images">
+            <img src="./images/Nail-Artist.jpg" alt="">
+            <p>Jeniffer Henry</p>
+            <h5>Nail Artist</h5>
+            <p>Consectetur adipisicing elit. Laborum fuga incidunt laboriosam voluptas iure, delectus..</p>
+            <a href="#">read more</a>
+        </div><!-- end news-images -->
+         <div class="news-images">
+            <img src="./images/Makeup-artist.jpg" alt="">
+            <p>Lucas Jenny</p>
+            <h5>Makeup artist</h5>
+            <p>Consectetur adipisicing elit. Laborum fuga incidunt laboriosam voluptas iure, delectus..</p>
+            <a href="#">read more</a>
+        </div><!-- end news-images -->
+    </div><!-- end news-content -->
+</div><!-- end news -->
+
+<br>
+
+<div class="icons">
+    <div class="delivery move">
+      <div>
+        <div>
+        <i class="fas fa-truck"></i>
+        <i class="fas fa-truck" id="icon"></i>
+        </div><!-- end div -->
+        <h5>Fast & Free Delivery</h5>
+        <p>Free delivery on all orders</p>
+      </div><!-- end div -->
+    </div><!-- end move -->
+   <div class="card move">
+    <div>
+        <div>
+     <i class="far fa-credit-card"></i>
+      <i class="far fa-credit-card" id="icon"></i>
+     </div><!-- end div -->
+    <h5>Secure Payment</h5>
+    <p>Pay Safely with Encrypted</p>
+    </div><!-- end div -->
+   </div><!-- end move -->
+   <div class="money move">
+    <div>
+        <div>
+     <i class="fas fa-money-bill-wave"></i>
+     <i class="fas fa-money-bill-wave" id="icon"></i>
+      </div><!-- end div -->
+    <h5>Payment Methods</h5>
+    <p>Multi Pay Options Available</p>
+   </div><!-- end div -->
+   </div><!-- end move -->
+    <div class="user move">
+        <div>
+        <div>
+        <i class="fas fa-user-clock"></i>
+        <i class="fas fa-user-clock" id="icon"></i>
+        </div><!-- end div -->
+        <h5>Fast Checkout</h5>
+        <p>Quick and Easy Checkout</p>
+        </div><!-- end div -->
+   </div><!-- end move -->
+</div><!-- end icons -->
+
+<br>
+
+<!-- start footer section -->
+<div class="footer">
+        <div class="footer-content">
+            <div class="div1">
+                <div class="head">
+                    <h2>Subscribe Newsletter</h2>
+                    <p>Subscribe newsletter to get 5% on all products.</p>
+                </div><!-- end head -->
+                <div class="email">
+                    <input type="email" placeholder="Enter Your Email">
+                    <button >Subscribe</button>
+                </div><!-- end email -->
+                <div class="footer-icons">
+                    <a href="#"><i class="fab fa-facebook face"></i></a>
+                    <a href="#"><i class="fab fa-instagram insta"></i></a>
+                    <a href="#"><i class="fab fa-youtube tube"></i></a>
+                </div><!-- end footer-icons -->
+            </div><!-- end div1 -->
+            <div class="borderr"></div>
+            <div class="div2">
+                <div class="footer-title">
+                    <i class="fas fa-spa"></i>
+                    <h2>Care <span>Shop</span></h2>
+                </div><!-- end footer-title -->
+                <div class="list">
+                    <h3>Brushes</h3>
+                    <a href="#">Flat Foundation Brush</a>
+                    <a href="#">Blending Brush</a>
+                    <a href="#">Angled Contour Brush</a>
+                    <a href="#">Fan Brush</a>
+                    <a href="#">Spoolie Brush</a>
+                </div><!-- end list -->
+                <div class="list">
+                    <h3>Powders</h3>
+                    <a href="#">Pressed Powder </a>
+                    <a href="#">Loose Powder</a>
+                    <a href="#">Translucent Powder </a>
+                    <a href="#">Setting Powder</a>
+                    <a href="#">Mineral Powder </a>
+                </div><!-- end list -->
+                <div class="list">
+                    <h3>lipsticks</h3>
+                    <a href="#">Matte Lipstick</a>
+                    <a href="#">Glossy Lipstick</a>
+                    <a href="#">Satin Lipstick</a>
+                    <a href="#">Liquid Lipstick</a>
+                    <a href="#">Lip Stain</a>
+                </div><!-- end list -->
+                <div class="list">
+                    <h3>Quick Links</h3>
+                    <a href="#">Track Your Order</a>
+                    <a href="#">Support</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Carrier</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact Us</a>
+                </div><!-- end list -->
+            </div><!-- end div2 -->
+            <div class="borderr"></div>
+            <div class="div3">
+                 <p>
+                    Copyright &copy; 2023 All rights reserved | This template is made with <span><i class="fas fa-heart"></i></span> by <a href="#">Arwa</a>
+                </p>
+            </div><!-- end div3 -->
+        </div><!-- end footer-content -->
+</div><!-- end footer -->
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+// Mobile menu toggle function
+function toggleMobileMenu() {
+    const mobileMenu = document.getElementById('mobileMenu');
+    const burgerIcon = document.querySelector('.burger-menu i');
+    
+    mobileMenu.classList.toggle('active');
+    
+    // Change burger icon to X when menu is open
+    if (mobileMenu.classList.contains('active')) {
+        burgerIcon.classList.remove('fa-bars');
+        burgerIcon.classList.add('fa-times');
+    } else {
+        burgerIcon.classList.remove('fa-times');
+        burgerIcon.classList.add('fa-bars');
+    }
+}
+
+// Mobile dropdown toggle function
+function toggleDropdown(event) {
+    event.preventDefault();
+    const dropdown = event.currentTarget;
+    dropdown.classList.toggle('active');
+}
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', function(event) {
+    const mobileMenu = document.getElementById('mobileMenu');
+    const burgerButton = document.querySelector('.burger-menu');
+    const navbar = document.querySelector('.navBar');
+    
+    if (!navbar.contains(event.target) && mobileMenu.classList.contains('active')) {
+        mobileMenu.classList.remove('active');
+        document.querySelector('.burger-menu i').classList.remove('fa-times');
+        document.querySelector('.burger-menu i').classList.add('fa-bars');
+    }
+});
+
+// Close mobile menu when window is resized to desktop
+window.addEventListener('resize', function() {
+    const mobileMenu = document.getElementById('mobileMenu');
+    const burgerIcon = document.querySelector('.burger-menu i');
+    
+    if (window.innerWidth > 768) {
+        mobileMenu.classList.remove('active');
+        burgerIcon.classList.remove('fa-times');
+        burgerIcon.classList.add('fa-bars');
+    }
+});
+</script>
+
+
+</body>
+</html>
